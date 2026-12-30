@@ -1,0 +1,18 @@
+configuration_128,total,minimum_words,median_words,maximum_words,under_50,under_100,under_150,valid_150
+Mistral-Large-3 | T=default | R=default,80,331,362.0,390,0,0,0,80
+claude-opus-4-8 | T=default | R=high,80,200,235.0,283,0,0,0,80
+claude-opus-4-8 | T=default | R=low,80,216,247.5,308,0,0,0,80
+claude-opus-4-8 | T=default | R=medium,80,208,235.5,301,0,0,0,80
+claude-opus-4-8 | T=default | R=xhigh,80,415,674.5,782,0,0,0,80
+gemini-3.5-flash | T=default | R=high,80,20,48.0,643,55,71,74,6
+gemini-3.5-flash | T=default | R=low,80,37,248.0,520,9,21,25,55
+gemini-3.5-flash | T=default | R=medium,80,14,48.0,568,46,67,72,8
+gemini-3.5-flash | T=default | R=minimal,80,349,392.0,417,0,0,0,80
+gpt-5.5 | T=0 | R=none,80,812,1436.5,1623,0,0,0,80
+gpt-5.5 | T=0.5 | R=none,80,882,1513.0,1635,0,0,0,80
+gpt-5.5 | T=1 | R=none,80,944,1519.0,1610,0,0,0,80
+gpt-5.5 | T=1.5 | R=none,80,801,1517.0,1621,0,0,0,80
+gpt-5.5 | T=default | R=high,80,362,775.5,1070,0,0,0,80
+gpt-5.5 | T=default | R=low,80,945,1150.5,1734,0,0,0,80
+gpt-5.5 | T=default | R=medium,80,745,1070.5,1598,0,0,0,80
+gpt-5.5 | T=default | R=xhigh,80,335,756.0,788,0,0,0,80

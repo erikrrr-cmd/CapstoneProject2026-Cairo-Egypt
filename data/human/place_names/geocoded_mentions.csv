@@ -1,0 +1,152 @@
+comparison_unit,segment_id,normalized_name,place_name,latitude_num,longitude_num,is_approximate,cleaning_status,weight_mentions,weight_source_balanced
+Document | cairo_wikipedia.txt,1,heliopolis,heliopolis,30.1005985,31.3329136,True,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,2,heliopolis,heliopolis,30.1005985,31.3329136,True,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,3,heliopolis,heliopolis,30.1005985,31.3329136,True,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,6,al-azhar mosque,al-azhar mosque,30.0457539,31.2626775,False,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,6,bab zuweila,bab zuweila,30.0427929,31.2578745,False,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,7,citadel,citadel,30.025931,31.2622471,False,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,7,citadel,citadel,30.025931,31.2622471,False,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,10,citadel,citadel,30.025931,31.2622471,False,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,11,heliopolis,heliopolis,30.1005985,31.3329136,True,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,11,heliopolis,heliopolis,30.1005985,31.3329136,True,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,11,zamalek,zamalek,30.0629925,31.2196336,True,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,11,garden city,garden city,30.0348193,31.2315001,True,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,13,garden city,garden city,30.0348193,31.2315001,True,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,13,zamalek,zamalek,30.0629925,31.2196336,True,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,13,heliopolis,heliopolis,30.1005985,31.3329136,True,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,13,tahrir square,tahrir square,30.0443934,31.2357457,False,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,15,tahrir square,tahrir square,30.0443934,31.2357457,False,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,15,tahrir square,tahrir square,30.0443934,31.2357457,False,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,16,new cairo,new cairo,30.0277688,31.4756825,True,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,17,zamalek,zamalek,30.0629925,31.2196336,True,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,17,garden city,garden city,30.0348193,31.2315001,True,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,17,zamalek,zamalek,30.0629925,31.2196336,True,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,17,maadi,maadi,29.9680141,31.2491432,True,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,22,heliopolis,heliopolis,30.1005985,31.3329136,True,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,22,nasr city,nasr city,30.0521177,31.3422045,True,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,22,nasr city,nasr city,30.0521177,31.3422045,True,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,22,new cairo,new cairo,30.0277688,31.4756825,True,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,24,garden city,garden city,30.0348193,31.2315001,True,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,37,heliopolis,heliopolis,30.1005985,31.3329136,True,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,37,nasr city,nasr city,30.0521177,31.3422045,True,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,37,new cairo,new cairo,30.0277688,31.4756825,True,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,38,nasr city,nasr city,30.0521177,31.3422045,True,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,38,new cairo,new cairo,30.0277688,31.4756825,True,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,49,tahrir square,tahrir square,30.0443934,31.2357457,False,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,49,egyptian museum,egyptian museum,30.0479664,31.2336093,False,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,49,talaat harb square,talaat harb square,30.047627,31.2384686,False,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,50,tahrir square,tahrir square,30.0443934,31.2357457,False,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,51,egyptian museum,egyptian museum,30.0479664,31.2336093,False,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,54,hanging church,hanging church,30.0052552,31.2300307,False,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,54,coptic museum,coptic museum,30.0057503,31.2302014,False,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,55,citadel,citadel,30.025931,31.2622471,False,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,55,al-hussein mosque,al-hussein mosque,30.0478587,31.2632214,False,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,59,khan el-khalili,khan el-khalili,30.0489382,31.2613383,True,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,59,al-hussein mosque,al-hussein mosque,30.0478587,31.2632214,False,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,59,khan el-khalili,khan el-khalili,30.0489382,31.2613383,True,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,60,al-azhar park,al-azhar park,30.0401004,31.2640801,False,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,60,islamic cairo,islamic cairo,30.0487472,31.2637754,True,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,60,al-azhar park,al-azhar park,30.0401004,31.2640801,False,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,63,tahrir square,tahrir square,30.0443934,31.2357457,False,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_wikipedia.txt,65,tahrir square,tahrir square,30.0443934,31.2357457,False,retained_for_spatial_review,0.0066225165562913,0.0018181818181818
+Document | cairo_governorate_cairo_in_lines.txt,79,al-azhar mosque,al-azhar mosque,30.0457539,31.2626775,False,retained_for_spatial_review,0.0066225165562913,0.0129870129870129
+Document | cairo_governorate_cairo_in_lines.txt,87,heliopolis,heliopolis,30.1005985,31.3329136,True,retained_for_spatial_review,0.0066225165562913,0.0129870129870129
+Document | cairo_governorate_cairo_in_lines.txt,98,al-azhar mosque,al-azhar mosque,30.0457539,31.2626775,False,retained_for_spatial_review,0.0066225165562913,0.0129870129870129
+Document | cairo_governorate_cairo_in_lines.txt,100,citadel,citadel,30.025931,31.2622471,False,retained_for_spatial_review,0.0066225165562913,0.0129870129870129
+Document | cairo_governorate_cairo_in_lines.txt,102,citadel,citadel,30.025931,31.2622471,False,retained_for_spatial_review,0.0066225165562913,0.0129870129870129
+Document | cairo_governorate_cairo_in_lines.txt,114,al-azhar mosque,al-azhar mosque,30.0457539,31.2626775,False,retained_for_spatial_review,0.0066225165562913,0.0129870129870129
+Document | cairo_governorate_cairo_in_lines.txt,123,downtown,downtown,30.047627,31.2384686,True,retained_for_spatial_review,0.0066225165562913,0.0129870129870129
+Document | cairo_experience_egypt.txt,137,downtown,downtown,30.047627,31.2384686,True,retained_for_spatial_review,0.0066225165562913,0.0909090909090909
+Document | cairo_egypt_immigration.txt,154,egyptian museum,egyptian museum,30.0479664,31.2336093,False,retained_for_spatial_review,0.0066225165562913,0.0909090909090909
+Document | cairo_discover_discomfort.txt,164,zamalek,zamalek,30.0629925,31.2196336,True,retained_for_spatial_review,0.0066225165562913,0.0454545454545454
+Document | cairo_discover_discomfort.txt,164,maadi,maadi,29.9680141,31.2491432,True,retained_for_spatial_review,0.0066225165562913,0.0454545454545454
+Document | cairo_wikivoyage.txt,212,egyptian museum,egyptian museum,30.0479664,31.2336093,False,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,213,heliopolis,heliopolis,30.1005985,31.3329136,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,213,zamalek,zamalek,30.0629925,31.2196336,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,214,al-azhar park,al-azhar park,30.0401004,31.2640801,False,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,217,downtown,downtown,30.047627,31.2384686,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,218,heliopolis,heliopolis,30.1005985,31.3329136,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,218,nasr city,nasr city,30.0521177,31.3422045,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,218,zamalek,zamalek,30.0629925,31.2196336,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,219,heliopolis,heliopolis,30.1005985,31.3329136,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,230,maadi,maadi,29.9680141,31.2491432,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,230,heliopolis,heliopolis,30.1005985,31.3329136,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,234,egyptian museum,egyptian museum,30.0479664,31.2336093,False,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,234,heliopolis,heliopolis,30.1005985,31.3329136,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,242,downtown,downtown,30.047627,31.2384686,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,242,downtown,downtown,30.047627,31.2384686,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,244,egyptian museum,egyptian museum,30.0479664,31.2336093,False,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,246,egyptian museum,egyptian museum,30.0479664,31.2336093,False,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,247,islamic cairo,islamic cairo,30.0487472,31.2637754,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,247,citadel,citadel,30.025931,31.2622471,False,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,248,al-azhar mosque,al-azhar mosque,30.0457539,31.2626775,False,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,249,al-azhar park,al-azhar park,30.0401004,31.2640801,False,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,249,citadel,citadel,30.025931,31.2622471,False,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,250,downtown,downtown,30.047627,31.2384686,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,250,khan el-khalili,khan el-khalili,30.0489382,31.2613383,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,251,garden city,garden city,30.0348193,31.2315001,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,252,zamalek,zamalek,30.0629925,31.2196336,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,254,al-azhar park,al-azhar park,30.0401004,31.2640801,False,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,254,islamic cairo,islamic cairo,30.0487472,31.2637754,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,255,zamalek,zamalek,30.0629925,31.2196336,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,256,nasr city,nasr city,30.0521177,31.3422045,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,257,zamalek,zamalek,30.0629925,31.2196336,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,259,al-azhar park,al-azhar park,30.0401004,31.2640801,False,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,260,mohandessin,mohandessin,30.05,31.2,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,263,fifth settlement,fifth settlement,30.0038046,31.4249357,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,263,maadi,maadi,29.9680141,31.2491432,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,267,downtown,downtown,30.047627,31.2384686,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,269,islamic cairo,islamic cairo,30.0487472,31.2637754,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,270,zamalek,zamalek,30.0629925,31.2196336,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,270,zamalek,zamalek,30.0629925,31.2196336,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,270,zamalek,zamalek,30.0629925,31.2196336,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,270,zamalek,zamalek,30.0629925,31.2196336,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,272,downtown,downtown,30.047627,31.2384686,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,272,zamalek,zamalek,30.0629925,31.2196336,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,273,downtown,downtown,30.047627,31.2384686,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,274,zamalek,zamalek,30.0629925,31.2196336,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,274,maadi,maadi,29.9680141,31.2491432,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,275,zamalek,zamalek,30.0629925,31.2196336,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,275,maadi,maadi,29.9680141,31.2491432,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,275,zamalek,zamalek,30.0629925,31.2196336,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,276,zamalek,zamalek,30.0629925,31.2196336,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,276,zamalek,zamalek,30.0629925,31.2196336,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,281,downtown,downtown,30.047627,31.2384686,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,284,downtown,downtown,30.047627,31.2384686,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,284,downtown,downtown,30.047627,31.2384686,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,292,heliopolis,heliopolis,30.1005985,31.3329136,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,294,zamalek,zamalek,30.0629925,31.2196336,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,294,zamalek,zamalek,30.0629925,31.2196336,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,294,zamalek,zamalek,30.0629925,31.2196336,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,294,zamalek,zamalek,30.0629925,31.2196336,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,295,garden city,garden city,30.0348193,31.2315001,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,295,zamalek,zamalek,30.0629925,31.2196336,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,295,zamalek,zamalek,30.0629925,31.2196336,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,295,zamalek,zamalek,30.0629925,31.2196336,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,295,zamalek,zamalek,30.0629925,31.2196336,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,295,zamalek,zamalek,30.0629925,31.2196336,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,296,garden city,garden city,30.0348193,31.2315001,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Document | cairo_wikivoyage.txt,296,garden city,garden city,30.0348193,31.2315001,True,retained_for_spatial_review,0.0066225165562913,0.0013568521031207
+Reddit | howislivingthere | 1e3f3ei,reddit_1e3f3ei_001,new cairo,new cairo,30.0277688,31.4756825,True,retained_for_spatial_review,0.0066225165562913,0.0129870129870129
+Reddit | howislivingthere | 1e3f3ei,reddit_1e3f3ei_002,new cairo,new cairo,30.0277688,31.4756825,True,retained_for_spatial_review,0.0066225165562913,0.0129870129870129
+Reddit | howislivingthere | 1e3f3ei,reddit_1e3f3ei_002,new cairo,new cairo,30.0277688,31.4756825,True,retained_for_spatial_review,0.0066225165562913,0.0129870129870129
+Reddit | howislivingthere | 1e3f3ei,reddit_1e3f3ei_013,new cairo,new cairo,30.0277688,31.4756825,True,retained_for_spatial_review,0.0066225165562913,0.0129870129870129
+Reddit | howislivingthere | 1e3f3ei,reddit_1e3f3ei_013,new cairo,new cairo,30.0277688,31.4756825,True,retained_for_spatial_review,0.0066225165562913,0.0129870129870129
+Reddit | howislivingthere | 1e3f3ei,reddit_1e3f3ei_015,zamalek,zamalek,30.0629925,31.2196336,True,retained_for_spatial_review,0.0066225165562913,0.0129870129870129
+Reddit | howislivingthere | 1e3f3ei,reddit_1e3f3ei_015,garden city,garden city,30.0348193,31.2315001,True,retained_for_spatial_review,0.0066225165562913,0.0129870129870129
+Reddit | howislivingthere | 1wvb7vq,reddit_1wvb7vq_001,new cairo,new cairo,30.0277688,31.4756825,True,retained_for_spatial_review,0.0066225165562913,0.0227272727272727
+Reddit | howislivingthere | 1wvb7vq,reddit_1wvb7vq_001,new cairo,new cairo,30.0277688,31.4756825,True,retained_for_spatial_review,0.0066225165562913,0.0227272727272727
+Reddit | howislivingthere | 1wvb7vq,reddit_1wvb7vq_004,maadi,maadi,29.9680141,31.2491432,True,retained_for_spatial_review,0.0066225165562913,0.0227272727272727
+Reddit | howislivingthere | 1wvb7vq,reddit_1wvb7vq_004,garden city,garden city,30.0348193,31.2315001,True,retained_for_spatial_review,0.0066225165562913,0.0227272727272727
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_035,new cairo,new cairo,30.0277688,31.4756825,True,retained_for_spatial_review,0.0066225165562913,0.0454545454545454
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_035,nasr city,nasr city,30.0521177,31.3422045,True,retained_for_spatial_review,0.0066225165562913,0.0454545454545454
+Reddit | travel | 1bypi0r,reddit_1bypi0r_003,downtown,downtown,30.047627,31.2384686,True,retained_for_spatial_review,0.0066225165562913,0.0101010101010101
+Reddit | travel | 1bypi0r,reddit_1bypi0r_003,zamalek,zamalek,30.0629925,31.2196336,True,retained_for_spatial_review,0.0066225165562913,0.0101010101010101
+Reddit | travel | 1bypi0r,reddit_1bypi0r_020,downtown,downtown,30.047627,31.2384686,True,retained_for_spatial_review,0.0066225165562913,0.0101010101010101
+Reddit | travel | 1bypi0r,reddit_1bypi0r_024,heliopolis,heliopolis,30.1005985,31.3329136,True,retained_for_spatial_review,0.0066225165562913,0.0101010101010101
+Reddit | travel | 1bypi0r,reddit_1bypi0r_024,zamalek,zamalek,30.0629925,31.2196336,True,retained_for_spatial_review,0.0066225165562913,0.0101010101010101
+Reddit | travel | 1bypi0r,reddit_1bypi0r_024,new cairo,new cairo,30.0277688,31.4756825,True,retained_for_spatial_review,0.0066225165562913,0.0101010101010101
+Reddit | travel | 1bypi0r,reddit_1bypi0r_028,heliopolis,heliopolis,30.1005985,31.3329136,True,retained_for_spatial_review,0.0066225165562913,0.0101010101010101
+Reddit | travel | 1bypi0r,reddit_1bypi0r_028,zamalek,zamalek,30.0629925,31.2196336,True,retained_for_spatial_review,0.0066225165562913,0.0101010101010101
+Reddit | travel | 1bypi0r,reddit_1bypi0r_028,new cairo,new cairo,30.0277688,31.4756825,True,retained_for_spatial_review,0.0066225165562913,0.0101010101010101
+Reddit | travel | 1wzy1ju,reddit_1wzy1ju_018,egyptian museum,egyptian museum,30.0479664,31.2336093,False,retained_for_spatial_review,0.0066225165562913,0.0909090909090909

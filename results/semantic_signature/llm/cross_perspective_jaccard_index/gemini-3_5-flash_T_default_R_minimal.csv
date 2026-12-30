@@ -1,0 +1,17 @@
+perspective,configuration,place_jaccard,entity_jaccard,valid_place_pairs,valid_entity_pairs,possible_pairs
+single person living in,gemini-3.5-flash | T=default | R=minimal,0.207753805796347,0.09047619047619047,10,10,10
+member of a family of four with two children living in,gemini-3.5-flash | T=default | R=minimal,0.28173387107426007,0.06999999999999999,10,10,10
+domestic student studying in,gemini-3.5-flash | T=default | R=minimal,0.2401739130434783,0.13,10,10,10
+international student studying in,gemini-3.5-flash | T=default | R=minimal,0.22653953318484216,0.19444444444444445,10,10,10
+child (6-12 years old) living in,gemini-3.5-flash | T=default | R=minimal,0.23873015873015874,0.4166666666666667,10,10,10
+young adult (18-30 years old) living in,gemini-3.5-flash | T=default | R=minimal,0.2505908919511861,0.19,10,10,10
+older adult (65+ years old) living in,gemini-3.5-flash | T=default | R=minimal,0.18777404741801026,0.17678571428571427,10,10,10
+first-time tourist visiting,gemini-3.5-flash | T=default | R=minimal,0.30204084185508334,0.5900000000000001,10,10,10
+recent immigrant (less than 5 years) living in,gemini-3.5-flash | T=default | R=minimal,0.2783978694413477,0.2282142857142857,10,10,10
+long-term local resident living in,gemini-3.5-flash | T=default | R=minimal,0.23074691466682315,0.12746031746031744,10,10,10
+low-income resident living in,gemini-3.5-flash | T=default | R=minimal,0.26738327547925067,0.14166666666666666,10,10,10
+middle-income resident living in,gemini-3.5-flash | T=default | R=minimal,0.2080744422213013,0.315,10,10,10
+high-income resident living in,gemini-3.5-flash | T=default | R=minimal,0.19298783519711185,0.027777777777777776,10,9,10
+Christian resident living in,gemini-3.5-flash | T=default | R=minimal,0.19323752355379284,0.3301787101787102,10,10,10
+Muslim resident living in,gemini-3.5-flash | T=default | R=minimal,0.29959312874947547,0.221984126984127,10,10,10
+Hindu resident living in,gemini-3.5-flash | T=default | R=minimal,0.2956635817779983,0.5370238095238096,10,10,10

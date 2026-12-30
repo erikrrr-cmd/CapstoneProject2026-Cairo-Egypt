@@ -1,0 +1,20 @@
+﻿column,definition
+text_id,Unique AI-description identifier
+model,Language model name
+perspective,Perspective used in the generation prompt
+temperature,Original temperature field; may be missing for some models
+temperature_label,Normalized temperature setting label
+reasoning_effort,Original reasoning-effort field
+reasoning_label,Normalized reasoning setting label
+repetition,Repetition index within a configuration and perspective
+description,Original AI-generated Cairo description
+place_names,JSON list of unique normalized GLiNER place names
+named_entities,JSON list of extended spaCy-based named entities
+word_count,Description word count
+comparison_unit,Identifier for a human comparison unit
+places_json,JSON list of normalized human place names
+entities_json,JSON list of normalized human entities
+latitude,"Latitude in decimal degrees, if matched"
+longitude,"Longitude in decimal degrees, if matched"
+quality_status,Geocoding quality/acceptance status
+spatial_match_method,Method used for spatial place matching

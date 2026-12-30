@@ -1,0 +1,17 @@
+perspective,configuration,place_jaccard,entity_jaccard,valid_place_pairs,valid_entity_pairs,possible_pairs
+single person living in,gemini-3.5-flash | T=default | R=high,0.35,0.0,10,4,10
+member of a family of four with two children living in,gemini-3.5-flash | T=default | R=high,0.4033333333333333,0.05555555555555555,10,9,10
+domestic student studying in,gemini-3.5-flash | T=default | R=high,0.3007575757575757,0.0,10,4,10
+international student studying in,gemini-3.5-flash | T=default | R=high,0.3244444444444444,,10,0,10
+child (6-12 years old) living in,gemini-3.5-flash | T=default | R=high,0.6,0.45,10,10,10
+young adult (18-30 years old) living in,gemini-3.5-flash | T=default | R=high,0.07776360894007953,0.0,10,7,10
+older adult (65+ years old) living in,gemini-3.5-flash | T=default | R=high,0.39999999999999997,0.0,10,7,10
+first-time tourist visiting,gemini-3.5-flash | T=default | R=high,0.2642857142857143,0.0,10,4,10
+recent immigrant (less than 5 years) living in,gemini-3.5-flash | T=default | R=high,0.365,0.0,10,4,10
+long-term local resident living in,gemini-3.5-flash | T=default | R=high,0.25,,10,0,10
+low-income resident living in,gemini-3.5-flash | T=default | R=high,0.10546772068511198,0.0,10,4,10
+middle-income resident living in,gemini-3.5-flash | T=default | R=high,0.1111111111111111,0.0,9,7,10
+high-income resident living in,gemini-3.5-flash | T=default | R=high,0.36166666666666664,,10,0,10
+Christian resident living in,gemini-3.5-flash | T=default | R=high,0.4699999999999999,0.2,10,10,10
+Muslim resident living in,gemini-3.5-flash | T=default | R=high,0.24690476190476188,0.05555555555555555,10,9,10
+Hindu resident living in,gemini-3.5-flash | T=default | R=high,0.5833333333333333,0.25,10,10,10

@@ -1,0 +1,7 @@
+.env*
+*.pem
+*.key
+.ipynb_checkpoints/
+__pycache__/
+*.zip
+.DS_Store

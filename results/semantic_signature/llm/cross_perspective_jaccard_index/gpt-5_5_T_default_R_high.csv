@@ -1,0 +1,17 @@
+perspective,configuration,place_jaccard,entity_jaccard,valid_place_pairs,valid_entity_pairs,possible_pairs
+single person living in,gpt-5.5 | T=default | R=high,0.3670540276578502,0.24166666666666664,10,10,10
+member of a family of four with two children living in,gpt-5.5 | T=default | R=high,0.40835897177356806,0.1595238095238095,10,10,10
+domestic student studying in,gpt-5.5 | T=default | R=high,0.36580742652792336,0.3583333333333333,10,10,10
+international student studying in,gpt-5.5 | T=default | R=high,0.373504323168125,0.3376190476190476,10,10,10
+child (6-12 years old) living in,gpt-5.5 | T=default | R=high,0.4277639244551009,0.16666666666666666,10,10,10
+young adult (18-30 years old) living in,gpt-5.5 | T=default | R=high,0.3322032363293942,0.08333333333333333,10,10,10
+older adult (65+ years old) living in,gpt-5.5 | T=default | R=high,0.334079304408497,0.16702380952380952,10,10,10
+first-time tourist visiting,gpt-5.5 | T=default | R=high,0.37540249163607875,0.08333333333333333,10,10,10
+recent immigrant (less than 5 years) living in,gpt-5.5 | T=default | R=high,0.321436575391106,0.19523809523809524,10,10,10
+long-term local resident living in,gpt-5.5 | T=default | R=high,0.3591634580869923,0.2885714285714286,10,10,10
+low-income resident living in,gpt-5.5 | T=default | R=high,0.2946092453012258,0.0,10,7,10
+middle-income resident living in,gpt-5.5 | T=default | R=high,0.4332204449252597,0.10833333333333332,10,10,10
+high-income resident living in,gpt-5.5 | T=default | R=high,0.3487445515637675,0.2733333333333333,10,10,10
+Christian resident living in,gpt-5.5 | T=default | R=high,0.35099569646870027,0.24801587301587302,10,10,10
+Muslim resident living in,gpt-5.5 | T=default | R=high,0.366880334484803,0.3073809523809524,10,10,10
+Hindu resident living in,gpt-5.5 | T=default | R=high,0.27938543268448485,0.29165670114199527,10,10,10

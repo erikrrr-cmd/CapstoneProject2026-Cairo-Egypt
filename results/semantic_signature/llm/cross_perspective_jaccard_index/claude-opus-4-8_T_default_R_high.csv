@@ -1,0 +1,17 @@
+perspective,configuration,place_jaccard,entity_jaccard,valid_place_pairs,valid_entity_pairs,possible_pairs
+single person living in,claude-opus-4-8 | T=default | R=high,0.2986966056818998,0.2533333333333333,10,10,10
+member of a family of four with two children living in,claude-opus-4-8 | T=default | R=high,0.48941253191253187,,10,0,10
+domestic student studying in,claude-opus-4-8 | T=default | R=high,0.23553571428571426,0.15833333333333333,10,10,10
+international student studying in,claude-opus-4-8 | T=default | R=high,0.2814409609997845,0.15,10,10,10
+child (6-12 years old) living in,claude-opus-4-8 | T=default | R=high,0.352940947940948,0.08333333333333333,10,10,10
+young adult (18-30 years old) living in,claude-opus-4-8 | T=default | R=high,0.2479481792717087,0.05,10,10,10
+older adult (65+ years old) living in,claude-opus-4-8 | T=default | R=high,0.16023082309847014,0.037037037037037035,10,9,10
+first-time tourist visiting,claude-opus-4-8 | T=default | R=high,0.2343972693972694,0.45,10,10,10
+recent immigrant (less than 5 years) living in,claude-opus-4-8 | T=default | R=high,0.40773726273726274,0.03571428571428571,10,7,10
+long-term local resident living in,claude-opus-4-8 | T=default | R=high,0.1680372405372405,0.16999999999999998,10,10,10
+low-income resident living in,claude-opus-4-8 | T=default | R=high,0.10495709957397263,0.0,10,7,10
+middle-income resident living in,claude-opus-4-8 | T=default | R=high,0.218264221158958,0.02,10,10,10
+high-income resident living in,claude-opus-4-8 | T=default | R=high,0.32778679653679654,0.0,10,4,10
+Christian resident living in,claude-opus-4-8 | T=default | R=high,0.2707044997486174,0.1683333333333333,10,10,10
+Muslim resident living in,claude-opus-4-8 | T=default | R=high,0.13282456707379306,0.23333333333333334,10,10,10
+Hindu resident living in,claude-opus-4-8 | T=default | R=high,0.35138528138528136,0.30297619047619045,10,10,10

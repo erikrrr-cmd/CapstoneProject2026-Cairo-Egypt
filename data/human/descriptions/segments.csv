@@ -1,0 +1,454 @@
+comparison_unit,segment_id,word_count,source_type
+Document | cairo_wikipedia.txt,1,396,Encyclopedia
+Document | cairo_wikipedia.txt,2,395,Encyclopedia
+Document | cairo_wikipedia.txt,3,387,Encyclopedia
+Document | cairo_wikipedia.txt,4,362,Encyclopedia
+Document | cairo_wikipedia.txt,5,208,Encyclopedia
+Document | cairo_wikipedia.txt,6,396,Encyclopedia
+Document | cairo_wikipedia.txt,7,188,Encyclopedia
+Document | cairo_wikipedia.txt,8,390,Encyclopedia
+Document | cairo_wikipedia.txt,9,321,Encyclopedia
+Document | cairo_wikipedia.txt,10,400,Encyclopedia
+Document | cairo_wikipedia.txt,11,281,Encyclopedia
+Document | cairo_wikipedia.txt,12,213,Encyclopedia
+Document | cairo_wikipedia.txt,13,191,Encyclopedia
+Document | cairo_wikipedia.txt,14,320,Encyclopedia
+Document | cairo_wikipedia.txt,15,176,Encyclopedia
+Document | cairo_wikipedia.txt,16,43,Encyclopedia
+Document | cairo_wikipedia.txt,17,587,Encyclopedia
+Document | cairo_wikipedia.txt,18,199,Encyclopedia
+Document | cairo_wikipedia.txt,19,150,Encyclopedia
+Document | cairo_wikipedia.txt,20,11,Encyclopedia
+Document | cairo_wikipedia.txt,21,12,Encyclopedia
+Document | cairo_wikipedia.txt,22,43,Encyclopedia
+Document | cairo_wikipedia.txt,23,8,Encyclopedia
+Document | cairo_wikipedia.txt,24,39,Encyclopedia
+Document | cairo_wikipedia.txt,25,8,Encyclopedia
+Document | cairo_wikipedia.txt,26,27,Encyclopedia
+Document | cairo_wikipedia.txt,27,105,Encyclopedia
+Document | cairo_wikipedia.txt,28,47,Encyclopedia
+Document | cairo_wikipedia.txt,29,18,Encyclopedia
+Document | cairo_wikipedia.txt,30,154,Encyclopedia
+Document | cairo_wikipedia.txt,31,190,Encyclopedia
+Document | cairo_wikipedia.txt,32,61,Encyclopedia
+Document | cairo_wikipedia.txt,33,56,Encyclopedia
+Document | cairo_wikipedia.txt,34,59,Encyclopedia
+Document | cairo_wikipedia.txt,35,4,Encyclopedia
+Document | cairo_wikipedia.txt,36,65,Encyclopedia
+Document | cairo_wikipedia.txt,37,180,Encyclopedia
+Document | cairo_wikipedia.txt,38,96,Encyclopedia
+Document | cairo_wikipedia.txt,39,51,Encyclopedia
+Document | cairo_wikipedia.txt,40,36,Encyclopedia
+Document | cairo_wikipedia.txt,41,119,Encyclopedia
+Document | cairo_wikipedia.txt,42,63,Encyclopedia
+Document | cairo_wikipedia.txt,43,13,Encyclopedia
+Document | cairo_wikipedia.txt,44,63,Encyclopedia
+Document | cairo_wikipedia.txt,45,57,Encyclopedia
+Document | cairo_wikipedia.txt,46,117,Encyclopedia
+Document | cairo_wikipedia.txt,47,98,Encyclopedia
+Document | cairo_wikipedia.txt,48,500,Encyclopedia
+Document | cairo_wikipedia.txt,49,231,Encyclopedia
+Document | cairo_wikipedia.txt,50,163,Encyclopedia
+Document | cairo_wikipedia.txt,51,54,Encyclopedia
+Document | cairo_wikipedia.txt,52,87,Encyclopedia
+Document | cairo_wikipedia.txt,53,77,Encyclopedia
+Document | cairo_wikipedia.txt,54,275,Encyclopedia
+Document | cairo_wikipedia.txt,55,246,Encyclopedia
+Document | cairo_wikipedia.txt,56,208,Encyclopedia
+Document | cairo_wikipedia.txt,57,219,Encyclopedia
+Document | cairo_wikipedia.txt,58,105,Encyclopedia
+Document | cairo_wikipedia.txt,59,100,Encyclopedia
+Document | cairo_wikipedia.txt,60,115,Encyclopedia
+Document | cairo_wikipedia.txt,61,116,Encyclopedia
+Document | cairo_wikipedia.txt,62,141,Encyclopedia
+Document | cairo_wikipedia.txt,63,162,Encyclopedia
+Document | cairo_wikipedia.txt,64,392,Encyclopedia
+Document | cairo_wikipedia.txt,65,18,Encyclopedia
+Document | cairo_wikipedia.txt,66,4,Encyclopedia
+Document | cairo_wikipedia.txt,67,535,Encyclopedia
+Document | cairo_wikipedia.txt,68,31,Encyclopedia
+Document | cairo_wikipedia.txt,69,58,Encyclopedia
+Document | cairo_governorate_cairo_in_lines.txt,70,50,Official website
+Document | cairo_governorate_cairo_in_lines.txt,71,37,Official website
+Document | cairo_governorate_cairo_in_lines.txt,72,76,Official website
+Document | cairo_governorate_cairo_in_lines.txt,73,39,Official website
+Document | cairo_governorate_cairo_in_lines.txt,74,31,Official website
+Document | cairo_governorate_cairo_in_lines.txt,75,54,Official website
+Document | cairo_governorate_cairo_in_lines.txt,76,33,Official website
+Document | cairo_governorate_cairo_in_lines.txt,77,18,Official website
+Document | cairo_governorate_cairo_in_lines.txt,78,24,Official website
+Document | cairo_governorate_cairo_in_lines.txt,79,16,Official website
+Document | cairo_governorate_cairo_in_lines.txt,80,30,Official website
+Document | cairo_governorate_cairo_in_lines.txt,81,46,Official website
+Document | cairo_governorate_cairo_in_lines.txt,82,59,Official website
+Document | cairo_governorate_cairo_in_lines.txt,83,37,Official website
+Document | cairo_governorate_cairo_in_lines.txt,84,48,Official website
+Document | cairo_governorate_cairo_in_lines.txt,85,29,Official website
+Document | cairo_governorate_cairo_in_lines.txt,86,34,Official website
+Document | cairo_governorate_cairo_in_lines.txt,87,61,Official website
+Document | cairo_governorate_cairo_in_lines.txt,88,40,Official website
+Document | cairo_governorate_cairo_in_lines.txt,89,38,Official website
+Document | cairo_governorate_cairo_in_lines.txt,90,65,Official website
+Document | cairo_governorate_cairo_in_lines.txt,91,31,Official website
+Document | cairo_governorate_cairo_in_lines.txt,92,21,Official website
+Document | cairo_governorate_cairo_in_lines.txt,93,53,Official website
+Document | cairo_governorate_cairo_in_lines.txt,94,21,Official website
+Document | cairo_governorate_cairo_in_lines.txt,95,41,Official website
+Document | cairo_governorate_cairo_in_lines.txt,96,55,Official website
+Document | cairo_governorate_cairo_in_lines.txt,97,112,Official website
+Document | cairo_governorate_cairo_in_lines.txt,98,133,Official website
+Document | cairo_governorate_cairo_in_lines.txt,99,44,Official website
+Document | cairo_governorate_cairo_in_lines.txt,100,54,Official website
+Document | cairo_governorate_cairo_in_lines.txt,101,34,Official website
+Document | cairo_governorate_cairo_in_lines.txt,102,26,Official website
+Document | cairo_governorate_cairo_in_lines.txt,103,70,Official website
+Document | cairo_governorate_cairo_in_lines.txt,104,65,Official website
+Document | cairo_governorate_cairo_in_lines.txt,105,41,Official website
+Document | cairo_governorate_cairo_in_lines.txt,106,46,Official website
+Document | cairo_governorate_cairo_in_lines.txt,107,56,Official website
+Document | cairo_governorate_cairo_in_lines.txt,108,27,Official website
+Document | cairo_governorate_cairo_in_lines.txt,109,62,Official website
+Document | cairo_governorate_cairo_in_lines.txt,110,45,Official website
+Document | cairo_governorate_cairo_in_lines.txt,111,58,Official website
+Document | cairo_governorate_cairo_in_lines.txt,112,51,Official website
+Document | cairo_governorate_cairo_in_lines.txt,113,52,Official website
+Document | cairo_governorate_cairo_in_lines.txt,114,30,Official website
+Document | cairo_governorate_cairo_in_lines.txt,115,24,Official website
+Document | cairo_governorate_cairo_in_lines.txt,116,37,Official website
+Document | cairo_governorate_cairo_in_lines.txt,117,46,Official website
+Document | cairo_governorate_cairo_in_lines.txt,118,21,Official website
+Document | cairo_governorate_cairo_in_lines.txt,119,39,Official website
+Document | cairo_governorate_cairo_in_lines.txt,120,20,Official website
+Document | cairo_governorate_cairo_in_lines.txt,121,34,Official website
+Document | cairo_governorate_cairo_in_lines.txt,122,21,Official website
+Document | cairo_governorate_cairo_in_lines.txt,123,45,Official website
+Document | cairo_governorate_cairo_in_lines.txt,124,44,Official website
+Document | cairo_governorate_cairo_in_lines.txt,125,30,Official website
+Document | cairo_governorate_cairo_in_lines.txt,126,41,Official website
+Document | cairo_governorate_cairo_in_lines.txt,127,30,Official website
+Document | cairo_governorate_cairo_in_lines.txt,128,51,Official website
+Document | cairo_governorate_cairo_in_lines.txt,129,62,Official website
+Document | cairo_governorate_cairo_in_lines.txt,130,31,Official website
+Document | cairo_governorate_cairo_in_lines.txt,131,51,Official website
+Document | cairo_governorate_cairo_in_lines.txt,132,26,Official website
+Document | cairo_governorate_cairo_in_lines.txt,133,45,Official website
+Document | cairo_experience_egypt.txt,134,78,Tourism website
+Document | cairo_experience_egypt.txt,135,68,Tourism website
+Document | cairo_experience_egypt.txt,136,46,Tourism website
+Document | cairo_experience_egypt.txt,137,105,Tourism website
+Document | cairo_experience_egypt.txt,138,90,Tourism website
+Document | cairo_experience_egypt.txt,139,18,Tourism website
+Document | cairo_experience_egypt.txt,140,15,Tourism website
+Document | cairo_experience_egypt.txt,141,19,Tourism website
+Document | cairo_experience_egypt.txt,142,21,Tourism website
+Document | cairo_experience_egypt.txt,143,21,Tourism website
+Document | cairo_experience_egypt.txt,144,23,Tourism website
+Document | cairo_experience_egypt.txt,145,19,Tourism website
+Document | cairo_experience_egypt.txt,146,21,Tourism website
+Document | cairo_experience_egypt.txt,147,16,Tourism website
+Document | cairo_experience_egypt.txt,148,21,Tourism website
+Document | cairo_experience_egypt.txt,149,16,Tourism website
+Document | cairo_citadel.txt,150,56,Official website
+Document | cairo_citadel.txt,151,77,Official website
+Document | cairo_citadel.txt,152,118,Official website
+Document | cairo_egypt_immigration.txt,153,69,Expat information / general advice
+Document | cairo_egypt_immigration.txt,154,38,Expat information / general advice
+Document | cairo_egypt_immigration.txt,155,23,Expat information / general advice
+Document | cairo_egypt_immigration.txt,156,49,Expat information / general advice
+Document | cairo_egypt_immigration.txt,157,62,Expat information / general advice
+Document | cairo_egypt_immigration.txt,158,35,Expat information / general advice
+Document | cairo_discover_discomfort.txt,159,64,Firsthand personal experience
+Document | cairo_discover_discomfort.txt,160,64,Firsthand personal experience
+Document | cairo_discover_discomfort.txt,161,52,Firsthand personal experience
+Document | cairo_discover_discomfort.txt,162,42,Firsthand personal experience
+Document | cairo_discover_discomfort.txt,163,39,Firsthand personal experience
+Document | cairo_discover_discomfort.txt,164,79,Firsthand personal experience
+Document | cairo_discover_discomfort.txt,165,52,Firsthand personal experience
+Document | cairo_discover_discomfort.txt,166,38,Firsthand personal experience
+Document | cairo_discover_discomfort.txt,167,37,Firsthand personal experience
+Document | cairo_discover_discomfort.txt,168,47,Firsthand personal experience
+Document | cairo_discover_discomfort.txt,169,31,Firsthand personal experience
+Document | cairo_discover_discomfort.txt,170,61,Firsthand personal experience
+Document | cairo_discover_discomfort.txt,171,37,Firsthand personal experience
+Document | cairo_discover_discomfort.txt,172,36,Firsthand personal experience
+Document | cairo_discover_discomfort.txt,173,55,Firsthand personal experience
+Document | cairo_discover_discomfort.txt,174,47,Firsthand personal experience
+Document | cairo_discover_discomfort.txt,175,35,Firsthand personal experience
+Document | cairo_discover_discomfort.txt,176,50,Firsthand personal experience
+Document | cairo_discover_discomfort.txt,177,28,Firsthand personal experience
+Document | cairo_discover_discomfort.txt,178,37,Firsthand personal experience
+Document | cairo_discover_discomfort.txt,179,29,Firsthand personal experience
+Document | cairo_discover_discomfort.txt,180,57,Firsthand personal experience
+Document | cairo_discover_discomfort.txt,181,31,Firsthand personal experience
+Document | cairo_spendlife_interview.txt,182,18,Firsthand expat interview
+Document | cairo_spendlife_interview.txt,183,35,Firsthand expat interview
+Document | cairo_spendlife_interview.txt,184,21,Firsthand expat interview
+Document | cairo_spendlife_interview.txt,185,39,Firsthand expat interview
+Document | cairo_spendlife_interview.txt,186,38,Firsthand expat interview
+Document | cairo_spendlife_interview.txt,187,37,Firsthand expat interview
+Document | cairo_spendlife_interview.txt,188,21,Firsthand expat interview
+Document | cairo_spendlife_interview.txt,189,45,Firsthand expat interview
+Document | cairo_spendlife_interview.txt,190,40,Firsthand expat interview
+Document | cairo_spendlife_interview.txt,191,17,Firsthand expat interview
+Document | cairo_spendlife_interview.txt,192,19,Firsthand expat interview
+Document | cairo_spendlife_interview.txt,193,29,Firsthand expat interview
+Document | cairo_spendlife_interview.txt,194,20,Firsthand expat interview
+Document | cairo_spendlife_interview.txt,195,28,Firsthand expat interview
+Document | cairo_spendlife_interview.txt,196,14,Firsthand expat interview
+Document | cairo_spendlife_interview.txt,197,28,Firsthand expat interview
+Document | cairo_spendlife_interview.txt,198,22,Firsthand expat interview
+Document | cairo_spendlife_interview.txt,199,43,Firsthand expat interview
+Document | cairo_spendlife_interview.txt,200,18,Firsthand expat interview
+Document | cairo_spendlife_interview.txt,201,23,Firsthand expat interview
+Document | cairo_spendlife_general.txt,202,28,General city description
+Document | cairo_spendlife_general.txt,203,26,General city description
+Document | cairo_spendlife_general.txt,204,16,General city description
+Document | cairo_spendlife_general.txt,205,22,General city description
+Document | cairo_spendlife_general.txt,206,46,General city description
+Document | cairo_spendlife_general.txt,207,29,General city description
+Document | cairo_spendlife_general.txt,208,33,General city description
+Document | cairo_spendlife_general.txt,209,25,General city description
+Document | cairo_spendlife_general.txt,210,38,General city description
+Document | cairo_spendlife_general.txt,211,28,General city description
+Document | cairo_wikivoyage.txt,212,131,Travel guide
+Document | cairo_wikivoyage.txt,213,122,Travel guide
+Document | cairo_wikivoyage.txt,214,125,Travel guide
+Document | cairo_wikivoyage.txt,215,142,Travel guide
+Document | cairo_wikivoyage.txt,216,122,Travel guide
+Document | cairo_wikivoyage.txt,217,135,Travel guide
+Document | cairo_wikivoyage.txt,218,131,Travel guide
+Document | cairo_wikivoyage.txt,219,148,Travel guide
+Document | cairo_wikivoyage.txt,220,122,Travel guide
+Document | cairo_wikivoyage.txt,221,124,Travel guide
+Document | cairo_wikivoyage.txt,222,138,Travel guide
+Document | cairo_wikivoyage.txt,223,124,Travel guide
+Document | cairo_wikivoyage.txt,224,140,Travel guide
+Document | cairo_wikivoyage.txt,225,125,Travel guide
+Document | cairo_wikivoyage.txt,226,129,Travel guide
+Document | cairo_wikivoyage.txt,227,142,Travel guide
+Document | cairo_wikivoyage.txt,228,96,Travel guide
+Document | cairo_wikivoyage.txt,229,125,Travel guide
+Document | cairo_wikivoyage.txt,230,125,Travel guide
+Document | cairo_wikivoyage.txt,231,129,Travel guide
+Document | cairo_wikivoyage.txt,232,123,Travel guide
+Document | cairo_wikivoyage.txt,233,143,Travel guide
+Document | cairo_wikivoyage.txt,234,122,Travel guide
+Document | cairo_wikivoyage.txt,235,123,Travel guide
+Document | cairo_wikivoyage.txt,236,134,Travel guide
+Document | cairo_wikivoyage.txt,237,122,Travel guide
+Document | cairo_wikivoyage.txt,238,139,Travel guide
+Document | cairo_wikivoyage.txt,239,122,Travel guide
+Document | cairo_wikivoyage.txt,240,121,Travel guide
+Document | cairo_wikivoyage.txt,241,144,Travel guide
+Document | cairo_wikivoyage.txt,242,125,Travel guide
+Document | cairo_wikivoyage.txt,243,131,Travel guide
+Document | cairo_wikivoyage.txt,244,139,Travel guide
+Document | cairo_wikivoyage.txt,245,128,Travel guide
+Document | cairo_wikivoyage.txt,246,129,Travel guide
+Document | cairo_wikivoyage.txt,247,127,Travel guide
+Document | cairo_wikivoyage.txt,248,124,Travel guide
+Document | cairo_wikivoyage.txt,249,131,Travel guide
+Document | cairo_wikivoyage.txt,250,122,Travel guide
+Document | cairo_wikivoyage.txt,251,131,Travel guide
+Document | cairo_wikivoyage.txt,252,120,Travel guide
+Document | cairo_wikivoyage.txt,253,123,Travel guide
+Document | cairo_wikivoyage.txt,254,124,Travel guide
+Document | cairo_wikivoyage.txt,255,121,Travel guide
+Document | cairo_wikivoyage.txt,256,128,Travel guide
+Document | cairo_wikivoyage.txt,257,133,Travel guide
+Document | cairo_wikivoyage.txt,258,121,Travel guide
+Document | cairo_wikivoyage.txt,259,121,Travel guide
+Document | cairo_wikivoyage.txt,260,124,Travel guide
+Document | cairo_wikivoyage.txt,261,130,Travel guide
+Document | cairo_wikivoyage.txt,262,102,Travel guide
+Document | cairo_wikivoyage.txt,263,121,Travel guide
+Document | cairo_wikivoyage.txt,264,108,Travel guide
+Document | cairo_wikivoyage.txt,265,140,Travel guide
+Document | cairo_wikivoyage.txt,266,127,Travel guide
+Document | cairo_wikivoyage.txt,267,131,Travel guide
+Document | cairo_wikivoyage.txt,268,145,Travel guide
+Document | cairo_wikivoyage.txt,269,126,Travel guide
+Document | cairo_wikivoyage.txt,270,126,Travel guide
+Document | cairo_wikivoyage.txt,271,132,Travel guide
+Document | cairo_wikivoyage.txt,272,127,Travel guide
+Document | cairo_wikivoyage.txt,273,124,Travel guide
+Document | cairo_wikivoyage.txt,274,124,Travel guide
+Document | cairo_wikivoyage.txt,275,131,Travel guide
+Document | cairo_wikivoyage.txt,276,142,Travel guide
+Document | cairo_wikivoyage.txt,277,138,Travel guide
+Document | cairo_wikivoyage.txt,278,127,Travel guide
+Document | cairo_wikivoyage.txt,279,135,Travel guide
+Document | cairo_wikivoyage.txt,280,134,Travel guide
+Document | cairo_wikivoyage.txt,281,141,Travel guide
+Document | cairo_wikivoyage.txt,282,132,Travel guide
+Document | cairo_wikivoyage.txt,283,139,Travel guide
+Document | cairo_wikivoyage.txt,284,143,Travel guide
+Document | cairo_wikivoyage.txt,285,131,Travel guide
+Document | cairo_wikivoyage.txt,286,135,Travel guide
+Document | cairo_wikivoyage.txt,287,148,Travel guide
+Document | cairo_wikivoyage.txt,288,124,Travel guide
+Document | cairo_wikivoyage.txt,289,127,Travel guide
+Document | cairo_wikivoyage.txt,290,123,Travel guide
+Document | cairo_wikivoyage.txt,291,122,Travel guide
+Document | cairo_wikivoyage.txt,292,128,Travel guide
+Document | cairo_wikivoyage.txt,293,128,Travel guide
+Document | cairo_wikivoyage.txt,294,134,Travel guide
+Document | cairo_wikivoyage.txt,295,137,Travel guide
+Document | cairo_wikivoyage.txt,296,133,Travel guide
+Document | cairo_wikivoyage.txt,297,146,Travel guide
+Reddit | howislivingthere | 1e3f3ei,reddit_1e3f3ei_001,120,reddit
+Reddit | howislivingthere | 1e3f3ei,reddit_1e3f3ei_002,120,reddit
+Reddit | howislivingthere | 1e3f3ei,reddit_1e3f3ei_003,120,reddit
+Reddit | howislivingthere | 1e3f3ei,reddit_1e3f3ei_004,120,reddit
+Reddit | howislivingthere | 1e3f3ei,reddit_1e3f3ei_005,120,reddit
+Reddit | howislivingthere | 1e3f3ei,reddit_1e3f3ei_006,120,reddit
+Reddit | howislivingthere | 1e3f3ei,reddit_1e3f3ei_007,120,reddit
+Reddit | howislivingthere | 1e3f3ei,reddit_1e3f3ei_008,120,reddit
+Reddit | howislivingthere | 1e3f3ei,reddit_1e3f3ei_009,120,reddit
+Reddit | howislivingthere | 1e3f3ei,reddit_1e3f3ei_010,120,reddit
+Reddit | howislivingthere | 1e3f3ei,reddit_1e3f3ei_011,120,reddit
+Reddit | howislivingthere | 1e3f3ei,reddit_1e3f3ei_012,120,reddit
+Reddit | howislivingthere | 1e3f3ei,reddit_1e3f3ei_013,120,reddit
+Reddit | howislivingthere | 1e3f3ei,reddit_1e3f3ei_014,120,reddit
+Reddit | howislivingthere | 1e3f3ei,reddit_1e3f3ei_015,120,reddit
+Reddit | howislivingthere | 1e3f3ei,reddit_1e3f3ei_016,120,reddit
+Reddit | howislivingthere | 1e3f3ei,reddit_1e3f3ei_017,120,reddit
+Reddit | howislivingthere | 1e3f3ei,reddit_1e3f3ei_018,120,reddit
+Reddit | howislivingthere | 1e3f3ei,reddit_1e3f3ei_019,120,reddit
+Reddit | howislivingthere | 1e3f3ei,reddit_1e3f3ei_020,25,reddit
+Reddit | howislivingthere | 1wvb7vq,reddit_1wvb7vq_001,120,reddit
+Reddit | howislivingthere | 1wvb7vq,reddit_1wvb7vq_002,120,reddit
+Reddit | howislivingthere | 1wvb7vq,reddit_1wvb7vq_003,120,reddit
+Reddit | howislivingthere | 1wvb7vq,reddit_1wvb7vq_004,120,reddit
+Reddit | howislivingthere | 1wvb7vq,reddit_1wvb7vq_005,45,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_001,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_002,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_003,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_004,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_005,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_006,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_007,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_008,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_009,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_010,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_011,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_012,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_013,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_014,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_015,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_016,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_017,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_018,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_019,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_020,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_021,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_022,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_023,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_024,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_025,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_026,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_027,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_028,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_029,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_030,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_031,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_032,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_033,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_034,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_035,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_036,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_037,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_038,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_039,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_040,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_041,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_042,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_043,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_044,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_045,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_046,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_047,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_048,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_049,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_050,120,reddit
+Reddit | interestingasfuck | 17qpnzl,reddit_17qpnzl_051,1,reddit
+Reddit | UrbanHell | 1vhxyyp,reddit_1vhxyyp_001,120,reddit
+Reddit | UrbanHell | 1vhxyyp,reddit_1vhxyyp_002,120,reddit
+Reddit | UrbanHell | 1vhxyyp,reddit_1vhxyyp_003,120,reddit
+Reddit | UrbanHell | 1vhxyyp,reddit_1vhxyyp_004,120,reddit
+Reddit | UrbanHell | 1vhxyyp,reddit_1vhxyyp_005,120,reddit
+Reddit | UrbanHell | 1vhxyyp,reddit_1vhxyyp_006,120,reddit
+Reddit | UrbanHell | 1vhxyyp,reddit_1vhxyyp_007,120,reddit
+Reddit | UrbanHell | 1vhxyyp,reddit_1vhxyyp_008,120,reddit
+Reddit | UrbanHell | 1vhxyyp,reddit_1vhxyyp_009,120,reddit
+Reddit | UrbanHell | 1vhxyyp,reddit_1vhxyyp_010,120,reddit
+Reddit | UrbanHell | 1vhxyyp,reddit_1vhxyyp_011,120,reddit
+Reddit | UrbanHell | 1vhxyyp,reddit_1vhxyyp_012,120,reddit
+Reddit | UrbanHell | 1vhxyyp,reddit_1vhxyyp_013,58,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_001,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_002,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_003,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_004,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_005,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_006,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_007,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_008,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_009,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_010,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_011,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_012,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_013,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_014,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_015,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_016,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_017,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_018,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_019,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_020,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_021,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_022,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_023,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_024,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_025,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_026,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_027,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_028,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_029,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_030,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_031,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_032,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_033,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_034,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_035,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_036,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_037,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_038,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_039,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_040,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_041,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_042,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_043,120,reddit
+Reddit | travel | 1bypi0r,reddit_1bypi0r_044,42,reddit
+Reddit | travel | 1wzy1ju,reddit_1wzy1ju_001,120,reddit
+Reddit | travel | 1wzy1ju,reddit_1wzy1ju_002,120,reddit
+Reddit | travel | 1wzy1ju,reddit_1wzy1ju_003,120,reddit
+Reddit | travel | 1wzy1ju,reddit_1wzy1ju_004,120,reddit
+Reddit | travel | 1wzy1ju,reddit_1wzy1ju_005,120,reddit
+Reddit | travel | 1wzy1ju,reddit_1wzy1ju_006,120,reddit
+Reddit | travel | 1wzy1ju,reddit_1wzy1ju_007,120,reddit
+Reddit | travel | 1wzy1ju,reddit_1wzy1ju_008,120,reddit
+Reddit | travel | 1wzy1ju,reddit_1wzy1ju_009,120,reddit
+Reddit | travel | 1wzy1ju,reddit_1wzy1ju_010,120,reddit
+Reddit | travel | 1wzy1ju,reddit_1wzy1ju_011,120,reddit
+Reddit | travel | 1wzy1ju,reddit_1wzy1ju_012,120,reddit
+Reddit | travel | 1wzy1ju,reddit_1wzy1ju_013,120,reddit
+Reddit | travel | 1wzy1ju,reddit_1wzy1ju_014,120,reddit
+Reddit | travel | 1wzy1ju,reddit_1wzy1ju_015,120,reddit
+Reddit | travel | 1wzy1ju,reddit_1wzy1ju_016,120,reddit
+Reddit | travel | 1wzy1ju,reddit_1wzy1ju_017,120,reddit
+Reddit | travel | 1wzy1ju,reddit_1wzy1ju_018,120,reddit
+Reddit | travel | 1wzy1ju,reddit_1wzy1ju_019,120,reddit
+Reddit | travel | 1wzy1ju,reddit_1wzy1ju_020,120,reddit
+Reddit | travel | 1wzy1ju,reddit_1wzy1ju_021,120,reddit
+Reddit | travel | 1wzy1ju,reddit_1wzy1ju_022,120,reddit
+Reddit | travel | 1wzy1ju,reddit_1wzy1ju_023,1,reddit

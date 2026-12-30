@@ -1,0 +1,7 @@
+topic,finding,interpretation
+Bandwidth effect — mentions,Mean cosine similarity rises from 0.7804 at 500 m to 0.8594 at 1000 m.,Coarser spatial smoothing is associated with greater AI-Human similarity.
+Bandwidth effect — source_balanced,Mean cosine similarity rises from 0.7578 at 500 m to 0.8287 at 1000 m.,Coarser spatial smoothing is associated with greater AI-Human similarity.
+Weighting effect — 500 m,Difference between mention-weighted and source-balanced similarity: 0.0226.,Human reference construction affects the measured spatial agreement.
+Weighting effect — 750 m,Difference between mention-weighted and source-balanced similarity: 0.0264.,Human reference construction affects the measured spatial agreement.
+Weighting effect — 1000 m,Difference between mention-weighted and source-balanced similarity: 0.0307.,Human reference construction affects the measured spatial agreement.
+Human source concentration,The two largest sources account for 77.5% of geocoded mentions.,"Source balancing is an important sensitivity analysis, but does not eliminate source selection bias."

@@ -1,0 +1,12 @@
+comparison_unit,geocoded_mentions,unique_positions,share_of_geocoded_mentions
+Document | cairo_wikivoyage.txt,67,14,0.4437086092715231
+Document | cairo_wikipedia.txt,50,18,0.3311258278145695
+Reddit | travel | 1bypi0r,9,4,0.0596026490066225
+Reddit | howislivingthere | 1e3f3ei,7,3,0.0463576158940397
+Document | cairo_governorate_cairo_in_lines.txt,7,4,0.0463576158940397
+Reddit | howislivingthere | 1wvb7vq,4,3,0.0264900662251655
+Document | cairo_discover_discomfort.txt,2,2,0.0132450331125827
+Reddit | interestingasfuck | 17qpnzl,2,2,0.0132450331125827
+Document | cairo_egypt_immigration.txt,1,1,0.0066225165562913
+Document | cairo_experience_egypt.txt,1,1,0.0066225165562913
+Reddit | travel | 1wzy1ju,1,1,0.0066225165562913
